@@ -36,3 +36,35 @@ un solo seguimiento a los 5 días como máximo; respetar a quien diga que no y a
 | 30–40 s | Llegan 4 sin reserva → "Espera estimada: 70 min" | "Llega un grupo sin reserva. En lugar de 'no sé', les das un tiempo de espera." |
 | 40–52 s | +15 min: Daniel Ruiz no llegó, el grupo pasa a la mesa 4 | "Alguien no llegó. A los 15 minutos el sistema libera su mesa y sienta al grupo." |
 | 52–60 s | Métricas: "No llegaron 1 · Sentados desde la espera 1" | "Ninguna mesa vacía por una reserva que no llega. ¿Lo probamos en tu restaurante?" |
+
+## Piloto de 7 días
+
+Oferta de cierre para quien respondió y vio la demo: probarlo una semana con su negocio real antes de decidir.
+Se ofrece en la segunda conversación, nunca en el primer mensaje.
+
+**Reglas comunes**
+- Día 0 (30 minutos con el dueño): se acuerdan **una sola cosa que medir**, cómo está hoy y **qué cifra decide si
+  sigue**. Se apunta antes de empezar; si no hay datos de partida, se dice y se mide desde cero.
+- Mensajes a clientes del negocio: siempre uno a uno, revisados y enviados a mano por una persona.
+- Día 7 (20 minutos): se miran los números juntos. Si se alcanzó la cifra, se pasa al presupuesto en PDF (fase 5).
+  Si no, se termina sin compromiso: se entregan sus datos exportados y se borran de la demo.
+- Límite de preparación por parte de Jorge: [HORAS_MAX_PILOTO] h. Precio del piloto: [PRECIO_PILOTO]
+  (gratis o descontado del presupuesto si sigue).
+
+**Qué se prueba**: la página de reservas en línea en paralelo al teléfono, y la sala y la lista de espera en una tableta
+del personal durante los servicios de la semana.
+
+| Qué se mide | Cifra que decide (ejemplo, se ajusta el día 0) |
+|---|---|
+| Reservas hechas en línea | 15 o más en la semana |
+| Mesas liberadas por clientes que no llegaron y vueltas a ocupar | al menos 2 |
+| Diferencia entre la espera estimada y la real | menos de 15 minutos de media |
+
+Texto para ofrecerlo:
+
+> Si te parece, lo probamos 7 días: ponemos el enlace de reservas en tu perfil de Google Maps e Instagram, sigues
+> atendiendo el teléfono como siempre y tu personal ve la sala en una tableta. Al final de la semana contamos reservas
+> y mesas recuperadas, y decides.
+
+**Antes de ofrecerlo (interno)**: guardar reservas en Supabase (hoy el almacén es en memoria), cargar el plano real de
+mesas en `config.ts` y probar un servicio completo con el gerente antes del primer día.
