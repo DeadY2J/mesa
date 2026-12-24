@@ -23,12 +23,16 @@ Horas estimadas a partir de `ALCANCE.md`; cifras de referencia, no un compromiso
 | Anticipo con Mercado Pago para grupos o fechas especiales | 6 | 6 × [TARIFA_HORA_USD] |
 | Menú QR con asistente IA | 16 | 16 × [TARIFA_HORA_USD] |
 
-Costes de terceros que paga el cliente (no incluidos): WhatsApp Cloud API por conversación, comisión de Mercado Pago,
-dominio y, si se supera el plan gratuito, Supabase y Vercel.
+Costes de terceros que paga el cliente (no incluidos): WhatsApp Cloud API por conversación, comisión de Mercado Pago
+y dominio.
 
 ### Mantenimiento mensual
-**[CUOTA_MENSUAL_USD] / mes**: alojamiento gestionado, copias de seguridad, actualizaciones de seguridad,
+**[CUOTA_MENSUAL_USD] / mes**: alojamiento, base de datos, copias de seguridad, actualizaciones de seguridad,
 cambios menores de configuración (mesas, horarios) y soporte por WhatsApp en horario laboral.
+
+Alojamiento y base de datos, incluidos en la cuota:
+- Alojamiento: plan de pago apto para uso comercial (Vercel Pro, desde 20 USD al mes, o alternativa equivalente).
+- Base de datos: según la tarifa vigente del proveedor.
 
 ### Total
 - Implantación: (20 + horas de integraciones elegidas) × [TARIFA_HORA_USD] USD.
